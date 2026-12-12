@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-roast"
+version = "0.1.0"
+description = "Your commit history, judged without mercy. Local only, no AI, no API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mudit Gauniyal" }]
+keywords = ["git", "cli", "roast", "commit-history", "fun"]
+
+[project.scripts]
+git-roast = "git_roast:main"
+
+[project.urls]
+Homepage = "https://github.com/muditgauniyaal/git-roast"
+
+[tool.setuptools]
+py-modules = ["git_roast"]
