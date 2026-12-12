@@ -57,7 +57,9 @@ git-roast . --json                # machine-readable, for your own dashboards of
 git-roast . --card roast.svg      # shareable SVG card, drop it in your README
 ```
 
-## Why local only
+## Privacy
+
+Local only. There is no server, no account, no telemetry and no network call in this tool. Nothing you run it on is uploaded, stored, logged or seen by anyone but you. The only file it ever writes is a card you explicitly ask for with `--card`.
 
 Commit messages are where developers are most honest and least professional. That data should not be shipped to some roast API for a joke. Everything here is deterministic rules over `git log` output: every score is explainable, every flag has a receipt, and it runs the same offline on a plane as it does at your desk.
 
@@ -66,6 +68,10 @@ Commit messages are where developers are most honest and least professional. Tha
 ```bash
 python3 -m unittest discover -s tests
 ```
+
+## Disclaimer
+
+Provided "as is", without warranty of any kind. This is a small open-source tool for information and entertainment. The author is not responsible for anything that follows from using it: not for decisions you make, conclusions you draw, data you lose, or outcomes of any kind. You use it entirely at your own risk. Verify anything that matters yourself.
 
 ## Support
 
